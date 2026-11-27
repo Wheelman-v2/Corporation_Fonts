@@ -5639,3 +5639,75 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/BeyondVillage/BeyondVillage_Regular.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'Hakgyoansim_Gajironghi'; /* 학교안심 가지롱히 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Gajironghi.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Deohagipen'; /* 학교안심 더하기펜 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Deohagipen.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Black'; /* 학교안심 소우주-Black */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Black.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Bold'; /* 학교안심 소우주-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Bold_1'; /* 학교안심 소우주-ExtraBold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Bold_1.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Light'; /* 학교안심 소우주-ExtraLight */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Light_1'; /* 학교안심 소우주-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Light_1.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Medium'; /* 학교안심 소우주-Medium */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Medium.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Regular'; /* 학교안심 소우주-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Bold_2'; /* 학교안심 소우주-SemiBold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Bold_2.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Sowooju_Thin'; /* 학교안심 소우주-Thin */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Sowooju_Thin.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hakgyoansim_Omyomi'; /* 학교안심 오묘미 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Omyomi.woff2') format('woff2');
+    font-display: swap;
+}
