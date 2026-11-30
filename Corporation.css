@@ -5711,3 +5711,9 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hakgyoansim/Hakgyoansim_Omyomi.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'Griun_YeonwooHaru'; /* 그리운 연우의 하루체-Rg */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Griun/Griun_YeonwooHaru.woff2') format('woff2');
+    font-display: swap;
+}
