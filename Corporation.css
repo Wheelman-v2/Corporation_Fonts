@@ -5844,3 +5844,11 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/Pear_Sans_Thin.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'SC_Jaemi_Cut'; /* 세창감정체 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/SeChang/SC_Jaemi_Cut.woff2') format('woff2');
+    font-display: swap;
+}
+
+
