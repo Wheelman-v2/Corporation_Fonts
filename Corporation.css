@@ -5851,4 +5851,56 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'arapshow_geoduri_Bold'; /* 어랍쇼_거두리체-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_geoduri_Bold.woff2') format('woff2');
+    font-display: swap;
+}
 
+@font-face {
+    font-family: 'arapshow_geoduri'; /* 어랍쇼_거두리체 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_geoduri.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_Bold'; /* 어랍쇼_둥근본고딕-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_ExtraLight'; /* 어랍쇼_둥근본고딕-ExtraLight */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_ExtraLight.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_Heavy'; /* 어랍쇼_둥근본고딕-Heavy */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Heavy.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_Light'; /* 어랍쇼_둥근본고딕-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_Medium'; /* 어랍쇼_둥근본고딕-Medium */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Medium.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_Normal'; /* 어랍쇼_둥근본고딕-Normal */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Normal.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_roundgothic_Regular'; /* 어랍쇼_둥근본고딕-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Regular.woff2') format('woff2');
+    font-display: swap;
+}
