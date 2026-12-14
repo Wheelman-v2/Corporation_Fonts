@@ -5904,3 +5904,27 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_roundgothic_Regular.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'Baekrokdang_Gojae_Regular'; /* 백록당 고재체-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Baekrokdang/Baekrokdang_Gojae_Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Baekrokdang_Baekja_Regular'; /* 백록당 백자체-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Baekrokdang/Baekrokdang_Baekja_Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Baekrokdang_Tanhwamok_Bold'; /* 백록당 탄화목체-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Baekrokdang/Baekrokdang_Tanhwamok_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Baekrokdang_Tanhwamok_Regular'; /* 백록당 탄화목체-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Baekrokdang/Baekrokdang_Tanhwamok_Regular.woff2') format('woff2');
+    font-display: swap;
+}
