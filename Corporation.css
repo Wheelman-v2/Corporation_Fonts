@@ -5718,7 +5718,6 @@
     font-display: swap;
 }
 
-
 @font-face {
     font-family: 'GapgolMunja_Bold'; /* 갑골문자체-Bold */
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_Bold.woff2') format('woff2');
@@ -5926,5 +5925,11 @@
 @font-face {
     font-family: 'Baekrokdang_Tanhwamok_Regular'; /* 백록당 탄화목체-Regular */
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Baekrokdang/Baekrokdang_Tanhwamok_Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DaLock_Wide_Regular'; /* 다락 넓쩍체-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Dalock/DaLock_Wide_Regular.woff2') format('woff2');
     font-display: swap;
 }
