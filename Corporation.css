@@ -5719,66 +5719,6 @@
 }
 
 @font-face {
-    font-family: 'GapgolMunja_Bold'; /* 갑골문자체-Bold */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_Bold.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GapgolMunja_ExtraLight'; /* 갑골문자체-ExtraLight */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_ExtraLight.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GapgolMunja_Light'; /* 갑골문자체-Light */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_Light.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GapgolMunja_Medium'; /* 갑골문자체-Medium */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_Medium.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GapgolMunja_Regular'; /* 갑골문자체-Regular */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_Regular.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GapgolMunja_SemiBold'; /* 갑골문자체-SemiBold */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_SemiBold.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GapgolMunja_Thin'; /* 갑골문자체-Thin */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/GapgolMunja_Thin.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Granola_Oblique_Regular'; /* 그래놀라 기울임-Regular */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/Granola_Oblique_Regular.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Granola_Tilt_Regular'; /* 그래놀라 삐딱함-Regular */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/Granola_Tilt_Regular.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Granola_Backslant_Regular'; /* 그래놀라 역기울임-Regular */
-    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/Granola_Backslant_Regular.woff2') format('woff2');
-    font-display: swap;
-}
-
-@font-face {
     font-family: 'Granola_Regular'; /* 그래놀라 정체-Regular */
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/THISISPEARWAY/Granola_Regular.woff2') format('woff2');
     font-display: swap;
