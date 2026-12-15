@@ -5933,3 +5933,75 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Dalock/DaLock_Wide_Regular.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'arapshow_Gongjicheon_Fog_Bold'; /* 어랍쇼 공지천안개-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Gongjicheon_Fog_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Gongjicheon_Fog_Light'; /* 어랍쇼 공지천안개-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Gongjicheon_Fog_Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Gongjicheon_Fog'; /* 어랍쇼 공지천안개 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Gongjicheon_Fog.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Bonguisan_Fog_Bold'; /* 어랍쇼 봉의산안개-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Bonguisan_Fog_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Bonguisan_Fog_Light'; /* 어랍쇼 봉의산안개-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Bonguisan_Fog_Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Bonguisan_Fog'; /* 어랍쇼 봉의산안개 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Bonguisan_Fog.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Soyanggang_Fog_Bold'; /* 어랍쇼 소양강안개-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Soyanggang_Fog_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Soyanggang_Fog_Light'; /* 어랍쇼 소양강안개-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Soyanggang_Fog_Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Soyanggang_Fog'; /* 어랍쇼 소양강안개 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Soyanggang_Fog.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Uiamho_Fog_Bold'; /* 어랍쇼 의암호안개-Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Uiamho_Fog_Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Uiamho_Fog_Light'; /* 어랍쇼 의암호안개-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Uiamho_Fog_Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'arapshow_Uiamho_Fog'; /* 어랍쇼 의암호안개 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Uiamho_Fog.woff2') format('woff2');
+    font-display: swap;
+}
