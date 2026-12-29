@@ -6024,3 +6024,141 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Gawitbap-Regular'; /* 가윗밥체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Gawitbap-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Siltteugi-Regular'; /* 실뜨기체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Siltteugi-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sotdae-Regular'; /* 솟대체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Sotdae-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Daenggi-Regular'; /* 댕기체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Daenggi-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Daritdol-Regular'; /* 다릿돌체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Daritdol-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Taengja-Regular'; /* 탱자명조 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Taengja-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Baramtteok-Regular'; /* 바람떡체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Baramtteok-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gwiyal-Regular'; /* 귀얄체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Gwiyal-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gubeungwan-Regular'; /* 굽은관체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Gubeungwan-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Jusaseon-Regular'; /* 주사선체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Jusaseon-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oraksil-Regular'; /* 오락실체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Oraksil-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Jilju-Regular'; /* 질주체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Jilju-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Jilju-Stripe'; /* 질주체 Stripe */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Jilju-Stripe.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mokkakgi-Bold'; /* 모깎기체 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Mokkakgi-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mokkakgi-Light'; /* 모깎기체 Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Mokkakgi-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mokkakgi-Stripe'; /* 모깎기체 Stripe */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Mokkakgi-Stripe.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Semokkol-Bold'; /* 세모꼴 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Semokkol-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Semokkol-Light'; /* 세모꼴 Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Semokkol-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FoldedDot[wght]'; /* 접힌점체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/FoldedDot%5Bwght%5D.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FoldedDot-Italic[wght]'; /* 접힌점체 Italic */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/FoldedDot-Italic%5Bwght%5D.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bangulmo-Regular'; /* 방울모꼴 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Bangulmo-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kiunmo-Italic'; /* 기운모꼴 Italic */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Kiunmo-Italic.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FoldedLetterpress-Heavy'; /* 접힌활자 Heavy */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/FoldedLetterpress-Heavy.woff2') format('woff2');
+    font-display: swap;
+}
+
