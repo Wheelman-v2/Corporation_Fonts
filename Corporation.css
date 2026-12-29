@@ -5945,3 +5945,58 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/arapshow/arapshow_Uiamho_Fog.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'Danawa_Enuri-Regular'; /* 다나와에누리-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Enuri-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Official-Light'; /* 다나와오피셜-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Official-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Official-Regular'; /* 다나와오피셜-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Official-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Eunhwa-Light'; /* 다나와은화-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Eunhwa-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Eunhwa-Regular'; /* 다나와은화-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Eunhwa-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Jina-Light'; /* 다나와지나-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Jina-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Jina-Regular'; /* 다나와지나-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Jina-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Jisu-Light'; /* 다나와지수-Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Jisu-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Danawa_Jisu-Regular'; /* 다나와지수-Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Danawa/Danawa_Jisu-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
