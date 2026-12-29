@@ -6000,3 +6000,27 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'CampdalTouring-Bold'; /* 캠달 투어링체 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Campdal/CampdalTouring-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CampdalTouring-Regular'; /* 캠달 투어링체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Campdal/CampdalTouring-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CampdalCamping-Bold'; /* 캠달 캠핑체 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Campdal/CampdalCamping-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CampdalCamping-Regular'; /* 캠달 캠핑체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Campdal/CampdalCamping-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
