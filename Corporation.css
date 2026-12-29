@@ -6264,3 +6264,15 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Chunsik_the_Alien_Girl-SemiBold'; /* 외계소녀춘식이체 SemiBold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/WSC_STUDIO/Chunsik_the_Alien_Girl-SemiBold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Chunsik_the_Alien_Girl-SemiBoldItalic'; /* 외계소녀춘식이체 SemiBold Italic */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/WSC_STUDIO/Chunsik_the_Alien_Girl-SemiBoldItalic.woff2') format('woff2');
+    font-display: swap;
+}
+
