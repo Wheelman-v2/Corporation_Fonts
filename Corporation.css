@@ -6216,3 +6216,21 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Nono_Archive_Prelude-ExtraLight'; /* 노노아카이브 프렐류드 ExtraLight */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Nono_Archive/Nono_Archive_Prelude-ExtraLight.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nono_Archive_Prelude-Light'; /* 노노아카이브 프렐류드 Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Nono_Archive/Nono_Archive_Prelude-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nono_Archive_Prelude-Regular'; /* 노노아카이브 프렐류드 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Nono_Archive/Nono_Archive_Prelude-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
