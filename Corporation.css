@@ -6276,3 +6276,39 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'OROM_AHN_CHAE_WON'; /* 오롬 안채원 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/OROM/OROM_AHN_CHAE_WON.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OROM_AN_NA_HYEON'; /* 오롬 안나현 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/OROM/OROM_AN_NA_HYEON.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OROM_LEE_HYEON_A'; /* 오롬 이현아 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/OROM/OROM_LEE_HYEON_A.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OROM_LEE_SOOIN'; /* 오롬 이수인 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/OROM/OROM_LEE_SOOIN.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OROM_RYU_SEON_YEONG'; /* 오롬 류선영 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/OROM/OROM_RYU_SEON_YEONG.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OROM_SHIN_SU_IN'; /* 오롬 신수인 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/OROM/OROM_SHIN_SU_IN.woff2') format('woff2');
+    font-display: swap;
+}
+
