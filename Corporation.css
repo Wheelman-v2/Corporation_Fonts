@@ -6162,3 +6162,57 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Folded_Myeongjo-Thin'; /* 접힌명조 Thin */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-Thin.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-ExtraLight'; /* 접힌명조 ExtraLight */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-ExtraLight.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-Light'; /* 접힌명조 Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-Regular'; /* 접힌명조 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-Medium'; /* 접힌명조 Medium */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-Medium.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-SemiBold'; /* 접힌명조 SemiBold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-SemiBold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-Bold'; /* 접힌명조 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-ExtraBold'; /* 접힌명조 ExtraBold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-ExtraBold.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Folded_Myeongjo-Heavy'; /* 접힌명조 Heavy */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/foldedpress/Folded_Myeongjo-Heavy.woff2') format('woff2');
+    font-display: swap;
+}
+
