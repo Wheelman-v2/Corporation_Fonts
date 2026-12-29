@@ -6312,3 +6312,15 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'YuyuTeukgaTag-Regular'; /* 유유특가체 딱지 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/YuyuTeukga/YuyuTeukgaTag-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'YuyuTeukga-Regular'; /* 유유특가체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/YuyuTeukga/YuyuTeukga-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
