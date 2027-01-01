@@ -6324,3 +6324,27 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'HyeanHand-Light'; /* 혜안필체 Light */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hyean/HyeanHand-Light.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HyeanHand-Regular'; /* 혜안필체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hyean/HyeanHand-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HyeanHand-Medium'; /* 혜안필체 Medium */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hyean/HyeanHand-Medium.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HyeanHand-Bold'; /* 혜안필체 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/Hyean/HyeanHand-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
