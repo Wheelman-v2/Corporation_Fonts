@@ -6348,3 +6348,9 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Chunsik_the_Alien_Girl_Title'; /* 외계소녀춘식이 타이틀체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Corporation_Fonts@main/WSC_STUDIO/Chunsik_the_Alien_Girl_Title.woff2') format('woff2');
+    font-display: swap;
+}
+
